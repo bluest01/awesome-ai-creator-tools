@@ -50,6 +50,7 @@ The list focuses on practical tools that help people record, transcribe, edit, s
 - [Claude](https://claude.ai/) - AI assistant for analysis, writing, and long-document workflows.
 - [Grammarly](https://www.grammarly.com/) - Writing assistance for clarity, grammar, and tone.
 - [LanguageTool](https://languagetool.org/) - Multilingual grammar and style checker.
+- [Sofia](https://www.sofia-post.com/en) - Drafts social media captions for photos and videos and schedules posts from WhatsApp.
 
 ## Developer resources
 
